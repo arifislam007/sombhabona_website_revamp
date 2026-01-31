@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Sombhabona's photo gallery - moments of hope, transformation, and joy from our programs and events.">
+  <title data-i18n="gallery_title">Photo Gallery - Sombhabona</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <header class="header" role="banner">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Sombhabona Home">
+        <div class="logo-icon">
+          <i class="fas fa-hands-holding-child" aria-hidden="true"></i>
+        </div>
+        <span class="logo-text">Sombha<span>bona</span></span>
+      </a>
+      
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="programs.html" class="nav-link" data-i18n="nav_programs">Programs</a>
+        <a href="get-involved.html" class="nav-link" data-i18n="nav_get_involved">Get Involved</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="language-toggle" aria-label="Switch language">
+          <i class="fas fa-globe" aria-hidden="true"></i>
+          <span class="lang-text">বাংলা</span>
+        </button>
+        <a href="donate.html" class="btn btn-primary btn-sm" data-i18n="nav_donate">Donate Now</a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav_home">Home</a>
+      <a href="programs.html" class="mobile-nav-link" data-i18n="nav_programs">Programs</a>
+      <a href="get-involved.html" class="mobile-nav-link" data-i18n="nav_get_involved">Get Involved</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav_about">About Us</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav_contact">Contact Us</a>
+      <a href="donate.html" class="btn btn-primary" data-i18n="nav_donate">Donate Now</a>
+    </nav>
+  </div>
+  
+  <main id="main-content">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title" class="page-header-title" data-i18n="gallery_title">Photo Gallery</h1>
+        <p class="page-header-subtitle" data-i18n="gallery_subtitle">Capturing moments of hope and transformation</p>
+      </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section class="section" style="background: var(--gray-50);">
+      <div class="container">
+        <!-- Filter Buttons -->
+        <div class="filter-buttons reveal">
+          <button class="filter-btn active" data-filter="all" data-i18n="gallery_filter_all">All</button>
+          <button class="filter-btn" data-filter="programs" data-i18n="gallery_filter_programs">Programs</button>
+          <button class="filter-btn" data-filter="events" data-i18n="gallery_filter_events">Events</button>
+          <button class="filter-btn" data-filter="volunteers" data-i18n="gallery_filter_volunteers">Volunteers</button>
+          <button class="filter-btn" data-filter="stories" data-i18n="gallery_filter_stories">Success Stories</button>
+        </div>
+        
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+          <div class="gallery-item reveal" data-category="programs">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=600&fit=crop" alt="Children in classroom" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Education Program</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="events">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&h=600&fit=crop" alt="Community event" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Annual Day 2023</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="volunteers">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=600&fit=crop" alt="Volunteers working" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Volunteer Team</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="stories">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&h=600&fit=crop" alt="Success story" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Rahim's Journey</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="programs">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=600&fit=crop" alt="Healthcare camp" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Health Camp</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="events">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&h=600&fit=crop" alt="Charity event" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Fundraising Event</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="programs">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=600&fit=crop" alt="Skills training" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Computer Training</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="stories">
+            <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=600&h=600&fit=crop" alt="Success story" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Fatima's Success</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="volunteers">
+            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600&h=600&fit=crop" alt="Volunteers" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Team Building</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="programs">
+            <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=600&h=600&fit=crop" alt="Art class" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Art Workshop</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="events">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600&h=600&fit=crop" alt="Cultural event" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Cultural Program</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="stories">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&h=600&fit=crop" alt="Graduation" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Graduation Day</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="text-center mt-8 reveal">
+          <button class="btn btn-outline" id="load-more">Load More Photos</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-label="Image viewer" aria-modal="true">
+    <button class="lightbox-close" aria-label="Close">
+      <i class="fas fa-times" aria-hidden="true"></i>
+    </button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous image">
+      <i class="fas fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <img class="lightbox-image" src="" alt="">
+    <button class="lightbox-nav lightbox-next" aria-label="Next image">
+      <i class="fas fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+  
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <i class="fas fa-hands-holding-child" aria-hidden="true"></i>
+            </div>
+            <span class="footer-logo-text">Sombhabona</span>
+          </div>
+          <p class="footer-description" data-i18n="footer_description">Creating possibilities for deprived children through education, healthcare, and skill development.</p>
+          <div class="footer-social">
+            <a href="https://facebook.com/sombhabona" class="footer-social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <i class="fab fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter" target="_blank" rel="noopener">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h3 class="footer-title" data-i18n="footer_links_title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link" data-i18n="nav_about">About Us</a></li>
+            <li><a href="programs.html" class="footer-link" data-i18n="nav_programs">Programs</a></li>
+            <li><a href="stories.html" class="footer-link">Success Stories</a></li>
+            <li><a href="gallery.html" class="footer-link">Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Events</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h3 class="footer-title" data-i18n="nav_get_involved">Get Involved</h3>
+          <ul class="footer-links">
+            <li><a href="donate.html" class="footer-link" data-i18n="nav_donate">Donate Now</a></li>
+            <li><a href="get-involved.html" class="footer-link">Volunteer</a></li>
+            <li><a href="get-involved.html#partner" class="footer-link">Partner With Us</a></li>
+            <li><a href="contact.html" class="footer-link" data-i18n="nav_contact">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h3 class="footer-title" data-i18n="footer_contact_title">Contact Us</h3>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope footer-contact-icon" aria-hidden="true"></i>
+            <span>info@sombhabona.org</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone footer-contact-icon" aria-hidden="true"></i>
+            <span>+8801737243447</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt footer-contact-icon" aria-hidden="true"></i>
+            <span data-i18n="footer_address">Mirpur, Dhaka, Bangladesh</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer_copyright">© 2024 Sombhabona. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="js/language.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Gallery specific JavaScript
+    document.addEventListener('DOMContentLoaded', function() {
+      // Initialize gallery filter
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          const filter = this.dataset.filter;
+          
+          // Update active button
+          filterBtns.forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+          
+          // Filter items
+          galleryItems.forEach(item => {
+            if (filter === 'all' || item.dataset.category === filter) {
+              item.style.display = 'block';
+              item.style.animation = 'fadeIn 0.3s ease';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+      
+      // Initialize lightbox
+      const lightbox = document.querySelector('.lightbox');
+      const lightboxImg = document.querySelector('.lightbox-image');
+      const lightboxClose = document.querySelector('.lightbox-close');
+      const lightboxPrev = document.querySelector('.lightbox-prev');
+      const lightboxNext = document.querySelector('.lightbox-next');
+      
+      let currentIndex = 0;
+      const visibleItems = () => Array.from(galleryItems).filter(item => item.style.display !== 'none');
+      
+      galleryItems.forEach((item, index) => {
+        item.addEventListener('click', () => {
+          const visible = visibleItems();
+          currentIndex = visible.indexOf(item);
+          openLightbox(visible[currentIndex].querySelector('img').src);
+        });
+      });
+      
+      function openLightbox(src) {
+        lightboxImg.src = src;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+      
+      function closeLightbox() {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+      
+      function showPrev() {
+        const visible = visibleItems();
+        currentIndex = (currentIndex - 1 + visible.length) % visible.length;
+        lightboxImg.src = visible[currentIndex].querySelector('img').src;
+      }
+      
+      function showNext() {
+        const visible = visibleItems();
+        currentIndex = (currentIndex + 1) % visible.length;
+        lightboxImg.src = visible[currentIndex].querySelector('img').src;
+      }
+      
+      lightboxClose?.addEventListener('click', closeLightbox);
+      lightboxPrev?.addEventListener('click', (e) => { e.stopPropagation(); showPrev(); });
+      lightboxNext?.addEventListener('click', (e) => { e.stopPropagation(); showNext(); });
+      
+      lightbox?.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showPrev();
+        if (e.key === 'ArrowRight') showNext();
+      });
+    });
+  </script>
+</body>
+</html>

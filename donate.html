@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Donate to Sombhabona NGO and help us empower deprived children through education, healthcare, and skill development.">
+  <title data-i18n="donate_title">Donate Now - Sombhabona</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <header class="header" role="banner">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Sombhabona Home">
+        <div class="logo-icon">
+          <i class="fas fa-hands-holding-child" aria-hidden="true"></i>
+        </div>
+        <span class="logo-text">Sombha<span>bona</span></span>
+      </a>
+      
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="programs.html" class="nav-link" data-i18n="nav_programs">Programs</a>
+        <a href="get-involved.html" class="nav-link" data-i18n="nav_get_involved">Get Involved</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="language-toggle" aria-label="Switch language">
+          <i class="fas fa-globe" aria-hidden="true"></i>
+          <span class="lang-text">বাংলা</span>
+        </button>
+        <a href="donate.html" class="btn btn-primary btn-sm" data-i18n="nav_donate">Donate Now</a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav_home">Home</a>
+      <a href="programs.html" class="mobile-nav-link" data-i18n="nav_programs">Programs</a>
+      <a href="get-involved.html" class="mobile-nav-link" data-i18n="nav_get_involved">Get Involved</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav_about">About Us</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav_contact">Contact Us</a>
+      <a href="donate.html" class="btn btn-primary" data-i18n="nav_donate">Donate Now</a>
+    </nav>
+  </div>
+  
+  <main id="main-content">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title" class="page-header-title" data-i18n="donate_title">Donate Now</h1>
+        <p class="page-header-subtitle" data-i18n="donate_subtitle">Your generosity creates lasting change in children's lives</p>
+      </div>
+    </section>
+    
+    <!-- Donation Form Section -->
+    <section class="section" style="background: var(--gray-50);">
+      <div class="container">
+        <div class="grid grid-2" style="align-items: start;">
+          <!-- Donation Form -->
+          <div class="card reveal" style="padding: 2.5rem;">
+            <form id="donation-form" action="#" method="POST">
+              <h2 style="margin-bottom: 1.5rem;" data-i18n="donate_select_amount">Select Amount</h2>
+              
+              <!-- Amount Buttons -->
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem;">
+                <button type="button" class="amount-btn btn btn-outline" data-amount="500" style="padding: 1rem;">৳500</button>
+                <button type="button" class="amount-btn btn btn-outline" data-amount="1000" style="padding: 1rem;">৳1000</button>
+                <button type="button" class="amount-btn btn btn-outline" data-amount="2000" style="padding: 1rem;">৳2000</button>
+                <button type="button" class="amount-btn btn btn-outline" data-amount="5000" style="padding: 1rem;">৳5000</button>
+                <button type="button" class="amount-btn btn btn-outline" data-amount="10000" style="padding: 1rem;">৳10000</button>
+                <button type="button" class="amount-btn btn btn-outline active" data-amount="custom" style="padding: 1rem;">Custom</button>
+              </div>
+              
+              <!-- Custom Amount -->
+              <div class="form-group">
+                <label class="form-label" data-i18n="donate_custom_amount">Or enter custom amount:</label>
+                <input type="number" class="form-input custom-amount" placeholder="Enter amount in BDT" min="1" required>
+              </div>
+              
+              <!-- Donation Type -->
+              <div class="form-group">
+                <label class="form-label">Donation Type</label>
+                <div style="display: flex; gap: 1.5rem;">
+                  <label class="form-checkbox">
+                    <input type="radio" name="donation-type" value="one-time" checked>
+                    <span data-i18n="donate_one_time">One-time</span>
+                  </label>
+                  <label class="form-checkbox">
+                    <input type="radio" name="donation-type" value="monthly">
+                    <span data-i18n="donate_monthly">Monthly</span>
+                  </label>
+                </div>
+              </div>
+              
+              <!-- Personal Info -->
+              <div class="form-group">
+                <label class="form-label" for="donor-name">Full Name *</label>
+                <input type="text" id="donor-name" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="donor-email">Email *</label>
+                <input type="email" id="donor-email" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="donor-phone">Phone</label>
+                <input type="tel" id="donor-phone" class="form-input">
+              </div>
+              
+              <!-- Payment Method -->
+              <div class="form-group">
+                <label class="form-label" data-i18n="donate_payment_method">Payment Method</label>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                  <label class="form-checkbox" style="padding: 1rem; border: 2px solid var(--gray-300); border-radius: 8px; cursor: pointer;">
+                    <input type="radio" name="payment-method" value="bkash" checked style="margin-right: 0.5rem;">
+                    <i class="fas fa-mobile-alt" aria-hidden="true"></i> bKash
+                  </label>
+                  <label class="form-checkbox" style="padding: 1rem; border: 2px solid var(--gray-300); border-radius: 8px; cursor: pointer;">
+                    <input type="radio" name="payment-method" value="nagad" style="margin-right: 0.5rem;">
+                    <i class="fas fa-mobile-alt" aria-hidden="true"></i> Nagad
+                  </label>
+                  <label class="form-checkbox" style="padding: 1rem; border: 2px solid var(--gray-300); border-radius: 8px; cursor: pointer;">
+                    <input type="radio" name="payment-method" value="bank" style="margin-right: 0.5rem;">
+                    <i class="fas fa-university" aria-hidden="true"></i> Bank Transfer
+                  </label>
+                  <label class="form-checkbox" style="padding: 1rem; border: 2px solid var(--gray-300); border-radius: 8px; cursor: pointer;">
+                    <input type="radio" name="payment-method" value="card" style="margin-right: 0.5rem;">
+                    <i class="fas fa-credit-card" aria-hidden="true"></i> Card
+                  </label>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;" data-i18n="donate_btn_proceed">
+                <i class="fas fa-lock" aria-hidden="true"></i> Proceed to Pay
+              </button>
+            </form>
+          </div>
+          
+          <!-- Impact Info -->
+          <div class="reveal">
+            <div class="card" style="padding: 2rem; margin-bottom: 2rem;">
+              <h3 style="margin-bottom: 1.5rem;" data-i18n="donate_impact_title">Your Impact</h3>
+              <ul style="list-style: none; padding: 0;">
+                <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--gray-200);">
+                  <div style="width: 48px; height: 48px; background: var(--primary-100); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-600);">
+                    <i class="fas fa-book" aria-hidden="true"></i>
+                  </div>
+                  <span data-i18n="donate_impact_500">৳500 = School supplies for 1 child for a month</span>
+                </li>
+                <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--gray-200);">
+                  <div style="width: 48px; height: 48px; background: var(--secondary-100); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--secondary-700);">
+                    <i class="fas fa-heartbeat" aria-hidden="true"></i>
+                  </div>
+                  <span data-i18n="donate_impact_1000">৳1000 = Medical checkup + medicine</span>
+                </li>
+                <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--gray-200);">
+                  <div style="width: 48px; height: 48px; background: var(--info); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; opacity: 0.8;">
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                  </div>
+                  <span data-i18n="donate_impact_2000">৳2000 = Monthly education support</span>
+                </li>
+                <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem 0;">
+                  <div style="width: 48px; height: 48px; background: var(--primary-600); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                    <i class="fas fa-gift" aria-hidden="true"></i>
+                  </div>
+                  <span data-i18n="donate_impact_5000">৳5000 = Complete support package</span>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="card" style="padding: 2rem;">
+              <h3 style="margin-bottom: 1rem;">Why Donate?</h3>
+              <ul style="list-style: none; padding: 0; color: var(--gray-600);">
+                <li style="padding: 0.5rem 0;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;" aria-hidden="true"></i> 100% transparent use of funds</li>
+                <li style="padding: 0.5rem 0;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;" aria-hidden="true"></i> Tax deductible donations</li>
+                <li style="padding: 0.5rem 0;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;" aria-hidden="true"></i> Regular impact reports</li>
+                <li style="padding: 0.5rem 0;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;" aria-hidden="true"></i> Secure payment processing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <i class="fas fa-hands-holding-child" aria-hidden="true"></i>
+            </div>
+            <span class="footer-logo-text">Sombhabona</span>
+          </div>
+          <p class="footer-description" data-i18n="footer_description">Creating possibilities for deprived children through education, healthcare, and skill development.</p>
+          <div class="footer-social">
+            <a href="https://facebook.com/sombhabona" class="footer-social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <i class="fab fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter" target="_blank" rel="noopener">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h3 class="footer-title" data-i18n="footer_links_title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link" data-i18n="nav_about">About Us</a></li>
+            <li><a href="programs.html" class="footer-link" data-i18n="nav_programs">Programs</a></li>
+            <li><a href="stories.html" class="footer-link">Success Stories</a></li>
+            <li><a href="gallery.html" class="footer-link">Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Events</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h3 class="footer-title" data-i18n="nav_get_involved">Get Involved</h3>
+          <ul class="footer-links">
+            <li><a href="donate.html" class="footer-link" data-i18n="nav_donate">Donate Now</a></li>
+            <li><a href="get-involved.html" class="footer-link">Volunteer</a></li>
+            <li><a href="get-involved.html#partner" class="footer-link">Partner With Us</a></li>
+            <li><a href="contact.html" class="footer-link" data-i18n="nav_contact">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h3 class="footer-title" data-i18n="footer_contact_title">Contact Us</h3>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope footer-contact-icon" aria-hidden="true"></i>
+            <span>info@sombhabona.org</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone footer-contact-icon" aria-hidden="true"></i>
+            <span>+8801737243447</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt footer-contact-icon" aria-hidden="true"></i>
+            <span data-i18n="footer_address">Mirpur, Dhaka, Bangladesh</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer_copyright">© 2024 Sombhabona. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="js/language.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Donation form specific JavaScript
+    document.addEventListener('DOMContentLoaded', function() {
+      const amountBtns = document.querySelectorAll('.amount-btn');
+      const customAmountInput = document.querySelector('.custom-amount');
+      const donationForm = document.getElementById('donation-form');
+      
+      // Amount button selection
+      amountBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          amountBtns.forEach(b => {
+            b.classList.remove('active');
+            b.classList.remove('btn-primary');
+            b.classList.add('btn-outline');
+          });
+          this.classList.add('active');
+          this.classList.remove('btn-outline');
+          this.classList.add('btn-primary');
+          
+          const amount = this.dataset.amount;
+          if (amount !== 'custom') {
+            customAmountInput.value = amount;
+          } else {
+            customAmountInput.value = '';
+            customAmountInput.focus();
+          }
+        });
+      });
+      
+      // Form submission
+      donationForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        if (validateForm(this)) {
+          // Simulate payment processing
+          const submitBtn = this.querySelector('button[type="submit"]');
+          const originalText = submitBtn.innerHTML;
+          submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+          submitBtn.disabled = true;
+          
+          setTimeout(() => {
+            showToast('Thank you for your donation! You will receive a confirmation email shortly.', 'success');
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            this.reset();
+          }, 2000);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

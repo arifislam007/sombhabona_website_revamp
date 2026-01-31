@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Sombhabona NGO for inquiries, partnerships, or support. We're here to help.">
+  <title data-i18n="contact_title">Contact Us - Sombhabona</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <header class="header" role="banner">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Sombhabona Home">
+        <div class="logo-icon">
+          <i class="fas fa-hands-holding-child" aria-hidden="true"></i>
+        </div>
+        <span class="logo-text">Sombha<span>bona</span></span>
+      </a>
+      
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="programs.html" class="nav-link" data-i18n="nav_programs">Programs</a>
+        <a href="get-involved.html" class="nav-link" data-i18n="nav_get_involved">Get Involved</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="contact.html" class="nav-link active" data-i18n="nav_contact">Contact Us</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="language-toggle" aria-label="Switch language">
+          <i class="fas fa-globe" aria-hidden="true"></i>
+          <span class="lang-text">বাংলা</span>
+        </button>
+        <a href="donate.html" class="btn btn-primary btn-sm" data-i18n="nav_donate">Donate Now</a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav_home">Home</a>
+      <a href="programs.html" class="mobile-nav-link" data-i18n="nav_programs">Programs</a>
+      <a href="get-involved.html" class="mobile-nav-link" data-i18n="nav_get_involved">Get Involved</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav_about">About Us</a>
+      <a href="contact.html" class="mobile-nav-link active" data-i18n="nav_contact">Contact Us</a>
+      <a href="donate.html" class="btn btn-primary" data-i18n="nav_donate">Donate Now</a>
+    </nav>
+  </div>
+  
+  <main id="main-content">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title" class="page-header-title" data-i18n="contact_title">Contact Us</h1>
+        <p class="page-header-subtitle" data-i18n="contact_subtitle">Get in touch with us for any inquiries or support</p>
+      </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="section" style="background: var(--gray-50);">
+      <div class="container">
+        <div class="grid grid-2" style="align-items: start;">
+          <!-- Contact Form -->
+          <div class="card reveal" style="padding: 2.5rem;">
+            <h2 style="margin-bottom: 1.5rem;">Send us a Message</h2>
+            <form id="contact-form" action="#" method="POST">
+              <div class="form-group">
+                <label class="form-label" for="contact-name" data-i18n="contact_form_name">Your Name *</label>
+                <input type="text" id="contact-name" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="contact-email" data-i18n="contact_form_email">Your Email *</label>
+                <input type="email" id="contact-email" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="contact-subject" data-i18n="contact_form_subject">Subject *</label>
+                <input type="text" id="contact-subject" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="contact-message" data-i18n="contact_form_message">Your Message *</label>
+                <textarea id="contact-message" class="form-textarea" rows="5" required></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;" data-i18n="contact_form_submit">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+              </button>
+            </form>
+          </div>
+          
+          <!-- Contact Info -->
+          <div class="reveal">
+            <div class="card" style="padding: 2rem; margin-bottom: 2rem;">
+              <h3 style="margin-bottom: 1.5rem;" data-i18n="contact_info_title">Contact Information</h3>
+              
+              <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="width: 48px; height: 48px; background: var(--primary-100); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-600); flex-shrink: 0;">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Address</h4>
+                  <p style="color: var(--gray-600);" data-i18n="footer_address">Mirpur, Dhaka, Bangladesh</p>
+                </div>
+              </div>
+              
+              <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="width: 48px; height: 48px; background: var(--secondary-100); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--secondary-700); flex-shrink: 0;">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Email</h4>
+                  <p style="color: var(--gray-600);">info@sombhabona.org</p>
+                </div>
+              </div>
+              
+              <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                <div style="width: 48px; height: 48px; background: var(--info); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; opacity: 0.8; flex-shrink: 0;">
+                  <i class="fas fa-phone" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Phone</h4>
+                  <p style="color: var(--gray-600);">+8801737243447</p>
+                </div>
+              </div>
+              
+              <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                <div style="width: 48px; height: 48px; background: var(--primary-600); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; flex-shrink: 0;">
+                  <i class="fas fa-clock" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;" data-i18n="contact_office_hours">Office Hours</h4>
+                  <p style="color: var(--gray-600);" data-i18n="contact_office_time">Sunday - Thursday: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="card" style="padding: 0; overflow: hidden;">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.1425090!2d90.3654!3d23.8103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ4JzM3LjEiTiA5MMKwMjEnNTUuNCJF!5e0!3m2!1sen!2sbd!4v1600000000000!5m2!1sen!2sbd"
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Sombhabona Office Location">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="grid grid-2">
+          <div class="card reveal" style="padding: 1.5rem;">
+            <h4 style="margin-bottom: 0.5rem;">How can I donate?</h4>
+            <p style="color: var(--gray-600);">You can donate online through our secure payment system using bKash, Nagad, bank transfer, or credit card. Visit our <a href="donate.html">Donate page</a> for more information.</p>
+          </div>
+          <div class="card reveal" style="padding: 1.5rem;">
+            <h4 style="margin-bottom: 0.5rem;">How can I volunteer?</h4>
+            <p style="color: var(--gray-600);">Fill out our volunteer application form on the <a href="get-involved.html">Get Involved page</a>. We'll review your application and contact you with opportunities.</p>
+          </div>
+          <div class="card reveal" style="padding: 1.5rem;">
+            <h4 style="margin-bottom: 0.5rem;">Is my donation tax-deductible?</h4>
+            <p style="color: var(--gray-600);">Yes, Sombhabona is a registered NGO, and all donations are tax-deductible. You will receive a receipt for your records.</p>
+          </div>
+          <div class="card reveal" style="padding: 1.5rem;">
+            <h4 style="margin-bottom: 0.5rem;">Can I visit your programs?</h4>
+            <p style="color: var(--gray-600);">Yes! We welcome visitors to see our work firsthand. Please contact us to schedule a visit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <i class="fas fa-hands-holding-child" aria-hidden="true"></i>
+            </div>
+            <span class="footer-logo-text">Sombhabona</span>
+          </div>
+          <p class="footer-description" data-i18n="footer_description">Creating possibilities for deprived children through education, healthcare, and skill development.</p>
+          <div class="footer-social">
+            <a href="https://facebook.com/sombhabona" class="footer-social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <i class="fab fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter" target="_blank" rel="noopener">
+              <i class="fab fa-twitter" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h3 class="footer-title" data-i18n="footer_links_title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link" data-i18n="nav_about">About Us</a></li>
+            <li><a href="programs.html" class="footer-link" data-i18n="nav_programs">Programs</a></li>
+            <li><a href="stories.html" class="footer-link">Success Stories</a></li>
+            <li><a href="gallery.html" class="footer-link">Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Events</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h3 class="footer-title" data-i18n="nav_get_involved">Get Involved</h3>
+          <ul class="footer-links">
+            <li><a href="donate.html" class="footer-link" data-i18n="nav_donate">Donate Now</a></li>
+            <li><a href="get-involved.html" class="footer-link">Volunteer</a></li>
+            <li><a href="get-involved.html#partner" class="footer-link">Partner With Us</a></li>
+            <li><a href="contact.html" class="footer-link" data-i18n="nav_contact">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h3 class="footer-title" data-i18n="footer_contact_title">Contact Us</h3>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope footer-contact-icon" aria-hidden="true"></i>
+            <span>info@sombhabona.org</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone footer-contact-icon" aria-hidden="true"></i>
+            <span>+8801737243447</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt footer-contact-icon" aria-hidden="true"></i>
+            <span data-i18n="footer_address">Mirpur, Dhaka, Bangladesh</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer_copyright">© 2024 Sombhabona. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="js/language.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const contactForm = document.getElementById('contact-form');
+      
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        if (validateForm(this)) {
+          const submitBtn = this.querySelector('button[type="submit"]');
+          const originalText = submitBtn.innerHTML;
+          submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+          submitBtn.disabled = true;
+          
+          setTimeout(() => {
+            showToast('Thank you for your message! We will get back to you soon.', 'success');
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            this.reset();
+          }, 2000);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
